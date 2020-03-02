@@ -5,13 +5,11 @@
  * Each transform reducer transforms
  * the code in some way
  * (built-in reducers are introduced below)
- */
-type TransformReducer = (code: string) => string;
+ */type TransformReducer = (code: string) => string;
 
 /**
  * The namespace of built-in transform reducers
- */
-namespace Reducers {
+ */namespace Reducers {
     /**
      * Remove import statements
      */
@@ -29,11 +27,15 @@ namespace Reducers {
      */
     const rmRef: TransformReducer;
     /**
-     * Remove prefixes
+     * Remove declare prefixes
      */
     const rmDeclare: TransformReducer;
     /**
-     * Remove inline comments (
+     * Remove private properties/methods
+     */
+    const rmPrivate: TransformReducer;
+    /**
+     * Remove inline comments
      */
     const rmInlineComments: TransformReducer;
     /**
@@ -56,8 +58,13 @@ namespace Reducers {
      */
     const transformBreaks: TransformReducer;
     /**
-     * Remove extra line breaks
+     * Remove all line breaks
+     * (you can place this reducer after all other
+     * removal reducers and append `transformBreaks`
+     * after this to transform break marks to line
+     * breaks while removing other line breaks created
+     * by other removal reducers)
      */
-    const rmExtraBreaks: TransformReducer;
+    const rmLineBreaks: TransformReducer;
 }
 ```
