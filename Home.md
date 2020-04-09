@@ -1,7 +1,8 @@
 # API Reference
 
-- [compose](compose)
-- [reducers](reducers)
-- [transformCode](transformCode)
-- [transformFile](transformFile)
-- [transformGlob](transformGlob)
+- [composer/compose](compose)
+- [composer/composeIndex](composeIndex)
+- [transform/reducers](reducers)
+- [transform/transformCode](transformCode)
+- [transform/transformFile](transformFile)
+- [transform/transformGlob](transformGlob)
