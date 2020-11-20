@@ -5,11 +5,13 @@
  * Each transform reducer transforms
  * the code in some way
  * (built-in reducers are introduced below)
- */type TransformReducer = (code: string) => string;
+ */
+type TransformReducer = (code: string) => string;
 
 /**
  * The namespace of built-in transform reducers
- */namespace Reducers {
+ */
+namespace Reducers {
     /**
      * Remove import statements
      */

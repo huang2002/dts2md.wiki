@@ -5,7 +5,8 @@
  * Composers accept the source file name and
  * transformed code, and generate the content
  * of correspoding document file
- */type Composer = (name: string, code: string) => string;
+ */
+type Composer = (name: string, code: string) => string;
 
 /**
  * Default composer that generate
@@ -17,5 +18,6 @@
  * ${code}
  * ```
  *
- */const compose: Composer;
+ */
+const compose: Composer;
 ```

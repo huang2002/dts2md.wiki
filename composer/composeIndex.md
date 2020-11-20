@@ -24,7 +24,8 @@ interface TransformEntry {
 /**
  * The index composer generates index file
  * content from the file entry array
- */type IndexComposer = (entries: TransformEntry[]) => string;
+ */
+type IndexComposer = (entries: TransformEntry[]) => string;
 
 /**
  * Default index composer that generate
@@ -36,5 +37,6 @@ interface TransformEntry {
  * - [path/to/file1](file1)
  * - [path/to/file2](file2)
  *
- */const composeIndex: IndexComposer;
+ */
+const composeIndex: IndexComposer;
 ```
