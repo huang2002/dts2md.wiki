@@ -35,5 +35,8 @@ interface TransformGlobOptions extends TransformFileOptions {
  * Transform multiple files using glob
  * (using `fast-glob` package internally)
  */
-const transformGlob: (glob: string | string[], options?: TransformGlobOptions) => Promise<TransformGlobResult>;
+const transformGlob: (glob: string | string[], options?: TransformGlobOptions) => Promise<{
+    entries: TransformEntry[];
+    indexFile: string | undefined;
+}>;
 ```
