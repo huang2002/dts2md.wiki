@@ -21,5 +21,5 @@ interface TransformFileOptions {
  * Generate the API reference from the source
  * file and output it to destination file
  */
-const transformFile: (source: string, destination: string, options?: TransformFileOptions | undefined) => Promise<void>;
+const transformFile: (source: string, destination: string, options?: TransformFileOptions) => Promise<void>;
 ```
